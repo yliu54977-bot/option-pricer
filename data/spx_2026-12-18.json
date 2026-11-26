@@ -1,0 +1,12 @@
+{
+  "underlying": "SPX",
+  "source": "finance.yahoo.com/quote/%5ESPX/options (Dec 18, 2026 expiry), read from the page on Nov 26, 2026",
+  "spot": 7182.78,
+  "spot_note": "Yahoo's 'At close: November 25 at 4:32:06 PM EST' index level",
+  "valuation": "2026-11-25T16:00:00-05:00",
+  "expiry": "2026-12-18T09:30:00-05:00",
+  "rate": 0.0409,
+  "rate_source": "FRED GS1M: 1-month Treasury yield, Oct 2026 average (latest published on Nov 26, 2026)",
+  "settlement":"AM: SPX monthly options settle on the opening prints of Dec 18, so time runs to 09:30",
+  "filter": "strikes that are multiples of 25 between 80% and 115% of spot; puts up to 103% of spot, calls from 97%; only quotes with bid > 0 and ask > bid. Yahoo showed no open interest, so that column is 0."
+}
