@@ -1,5 +1,7 @@
 # Option Pricer
 
+[![tests](https://github.com/yliu54977-bot/option-pricer/actions/workflows/tests.yml/badge.svg)](https://github.com/yliu54977-bot/option-pricer/actions/workflows/tests.yml)
+
 Prices European and American options three ways (Black-Scholes, a binomial tree, Monte Carlo), checks the three against each other, and then compares the textbook model with real S&P 500 (SPX) option prices.
 
 The main result: one Black-Scholes volatility cannot price the SPX chain. On Nov 25, 2026, the market valued options 20% below the forward at 48% implied volatility and options at the forward at 22.5%. A flat 22.5% model says the 5,775 put is worth $0.00; it traded at $9.30.
